@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47817433e486e9b429607f09c14a8ad0, type: 3}
+  m_Name: Mozi 1
+  m_EditorClassIdentifier: 
+  knowledgeID: mozi
+  title: "\u58A8\u5B50"
+  description: "\u58A8\u5B50\uFF08\u7EA6\u524D470\uFF0D\u524D391\uFF09\uFF0C\u6218\u56FD\u601D\u60F3\u5BB6\uFF0C\u58A8\u5BB6\u5B66\u6D3E\u521B\u59CB\u4EBA\u3002\u4E3B\u5F20\u201C\u517C\u7231\u201D\u201C\u975E\u653B\u201D\uFF0C\u53CD\u5BF9\u6218\u4E89\uFF0C\u63D0\u5021\u8282\u4FED\u5C1A\u8D24\u3002\u9996\u521B\u53E4\u4EE3\u903B\u8F91\u5B66\u4E0E\u79D1\u5B66\u5B9E\u9A8C\uFF0C\u53D1\u73B0\u5149\u5B66\u6210\u50CF\u3001\u529B\u5B66\u539F\u7406\uFF0C\u6240\u8457\u300A\u58A8\u5B50\u300B\u542B\u6570\u5B66\u3001\u51E0\u4F55\u7B49\u79D1\u5B66\u8BBA\u8FF0\u3002\u58A8\u5BB6\u66FE\u4E0E\u5112\u5BB6\u5E76\u79F0\u663E\u5B66\uFF0C\u5176\u5E73\u7B49\u7406\u5FF5\u4E0E\u79D1\u6280\u601D\u60F3\u5F71\u54CD\u6DF1\u8FDC\uFF0C\u88AB\u8A89\u4E3A\u4E2D\u534E\u6587\u660E\u65E9\u671F\u79D1\u5B66\u7CBE\u795E\u7684\u4EE3\u8868\u3002"
+  icon: {fileID: 4500397092888439212, guid: 65cecc808067fc54e972bc3c18819cb9, type: 3}
+  detailSprite: {fileID: 4500397092888439212, guid: 65cecc808067fc54e972bc3c18819cb9, type: 3}
+  category: 1
+  categoryIllustration: {fileID: 4500397092888439212, guid: 65cecc808067fc54e972bc3c18819cb9, type: 3}

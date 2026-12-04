@@ -1,0 +1,45 @@
+# ---------- Unity 生成与本地文件 ----------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Aa]ssets/AssetStoreTools*
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unitystate
+*.tmp
+.DS_Store
+
+# ---------- 第三方素材包（不纳入代码仓库） ----------
+Assets/Cainos/
+Assets/Plugins/
+Assets/Unity.VisualScripting.Generated/
+Assets/Footsteps - Essentials/
+Assets/Casual Game Sounds U6/
+Assets/TextMesh Pro/
+
+# ---------- 大体积媒体与源美术文件 ----------
+*.fbx
+*.max
+*.psd
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.avi
+*.mov
+*.otf
+*.ttf
+*.OTF
+*.TTF
+*SDF.asset

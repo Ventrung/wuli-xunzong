@@ -1,0 +1,740 @@
+fileFormatVersion: 2
+guid: 242e2acb6199f724aadeaae839a16c50
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4996071264365727596
+    second: UIbox2_0
+  - first:
+      213: 2962121913495303072
+    second: UIbox2_1
+  - first:
+      213: 7121714137846414048
+    second: UIbox2_2
+  - first:
+      213: 6920464177412665414
+    second: UIbox2_3
+  - first:
+      213: -4863059862978446899
+    second: UIbox2_4
+  - first:
+      213: -3129900712890499191
+    second: UIbox2_5
+  - first:
+      213: 1549681239274091005
+    second: UIbox2_6
+  - first:
+      213: 9077512560627443106
+    second: UIbox2_7
+  - first:
+      213: -6693659727751536548
+    second: UIbox2_8
+  - first:
+      213: 50080946954862212
+    second: UIbox2_9
+  - first:
+      213: -1608039323487483790
+    second: UIbox2_10
+  - first:
+      213: 7226491951532619460
+    second: UIbox2_11
+  - first:
+      213: -1715348020878692174
+    second: UIbox2_12
+  - first:
+      213: -5811964759866024823
+    second: UIbox2_13
+  - first:
+      213: -7888250922163957640
+    second: UIbox2_14
+  - first:
+      213: 9056209160210078696
+    second: UIbox2_15
+  - first:
+      213: -164579673025548243
+    second: UIbox2_16
+  - first:
+      213: -780021106340967579
+    second: UIbox2_17
+  - first:
+      213: 6517503850194896536
+    second: UIbox2_18
+  - first:
+      213: 3414037553280187203
+    second: UIbox2_19
+  - first:
+      213: 5717895181829393045
+    second: UIbox2_20
+  - first:
+      213: 3038138445848434291
+    second: UIbox2_21
+  - first:
+      213: -6344615152756887264
+    second: UIbox2_22
+  - first:
+      213: 673854331894302139
+    second: UIbox2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UIbox2_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 79
+        width: 12
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490b1f6c7a36aaab0800000000000000
+      internalID: -4996071264365727596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 179
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3b943bf229b1920800000000000000
+      internalID: 2962121913495303072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 179
+        width: 252
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea7632a64965d260800000000000000
+      internalID: 7121714137846414048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_3
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 179
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6407f7fc08d6a0060800000000000000
+      internalID: 6920464177412665414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_4
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 79
+        width: 12
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9b5b9f1d0f28cb0800000000000000
+      internalID: -4863059862978446899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 79
+        width: 12
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f7be172eb5094d0800000000000000
+      internalID: -3129900712890499191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_6
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 179
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1f40660e2918510800000000000000
+      internalID: 1549681239274091005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_7
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 179
+        width: 252
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a56854449dc9fd70800000000000000
+      internalID: 9077512560627443106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_8
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 179
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50280031f75b13a0800000000000000
+      internalID: -6693659727751536548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_9
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 79
+        width: 12
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e724d1b5ce1b000800000000000000
+      internalID: 50080946954862212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_10
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 69
+        width: 12
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2784baa41c81fa9e0800000000000000
+      internalID: -1608039323487483790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_11
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 189
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6325f6428a94460800000000000000
+      internalID: 7226491951532619460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_12
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 189
+        width: 262
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b03b55301cd138e0800000000000000
+      internalID: -1715348020878692174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_13
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 189
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cd81118d0c75fa0800000000000000
+      internalID: -5811964759866024823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_14
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 69
+        width: 12
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870154d749d478290800000000000000
+      internalID: -7888250922163957640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebd5f5df3e1ead70800000000000000
+      internalID: 9056209160210078696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 79
+        width: 252
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20ff0cc8ab47bdf0800000000000000
+      internalID: -164579673025548243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_17
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b4d3fbfeecc25f0800000000000000
+      internalID: -780021106340967579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_18
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 79
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8968b157833d27a50800000000000000
+      internalID: 6517503850194896536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_19
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 79
+        width: 252
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bfb1df019116f20800000000000000
+      internalID: 3414037553280187203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_20
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 79
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59acbd78f5b0a5f40800000000000000
+      internalID: 5717895181829393045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_21
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 69
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376d04bd1d2a92a20800000000000000
+      internalID: 3038138445848434291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_22
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 69
+        width: 262
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0217d5f322663f7a0800000000000000
+      internalID: -6344615152756887264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIbox2_23
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 69
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb50be2d1f20a5900800000000000000
+      internalID: 673854331894302139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UIbox2_0: -4996071264365727596
+      UIbox2_1: 2962121913495303072
+      UIbox2_10: -1608039323487483790
+      UIbox2_11: 7226491951532619460
+      UIbox2_12: -1715348020878692174
+      UIbox2_13: -5811964759866024823
+      UIbox2_14: -7888250922163957640
+      UIbox2_15: 9056209160210078696
+      UIbox2_16: -164579673025548243
+      UIbox2_17: -780021106340967579
+      UIbox2_18: 6517503850194896536
+      UIbox2_19: 3414037553280187203
+      UIbox2_2: 7121714137846414048
+      UIbox2_20: 5717895181829393045
+      UIbox2_21: 3038138445848434291
+      UIbox2_22: -6344615152756887264
+      UIbox2_23: 673854331894302139
+      UIbox2_3: 6920464177412665414
+      UIbox2_4: -4863059862978446899
+      UIbox2_5: -3129900712890499191
+      UIbox2_6: 1549681239274091005
+      UIbox2_7: 9077512560627443106
+      UIbox2_8: -6693659727751536548
+      UIbox2_9: 50080946954862212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

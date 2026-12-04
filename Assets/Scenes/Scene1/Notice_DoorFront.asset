@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6f95dbb7a844c14e83a1ff421cfb039, type: 3}
+  m_Name: Notice_DoorFront
+  m_EditorClassIdentifier: 
+  npcName: "\u544A\u793A\u724C0000"
+  dialogueLines:
+  - characterName: "\u544A\u793A\u724C"
+    characterPortrait: {fileID: -8845207776900307410, guid: 91154fd24c8a06c48acf941e656ac4d5, type: 3}
+    dialogueText: "\u57CE\u95E8\u5F00\u542F\u65F6\u95F4\u2014\u2014\u536F\u65F6\u81F3\u620C\u65F6"

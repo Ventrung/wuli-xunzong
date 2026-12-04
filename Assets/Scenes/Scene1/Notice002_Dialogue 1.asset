@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6f95dbb7a844c14e83a1ff421cfb039, type: 3}
+  m_Name: Notice002_Dialogue 1
+  m_EditorClassIdentifier: 
+  npcName: "\u544A\u793A\u724C2"
+  dialogueLines:
+  - characterName: "\u544A\u793A\u724C"
+    characterPortrait: {fileID: -8845207776900307410, guid: 91154fd24c8a06c48acf941e656ac4d5, type: 3}
+    dialogueText: "\u8FD9\u4E2A\u7F16\u949F\u9700\u8981\u4E00\u4E2A\u7EA2\u8272\u7684\u4E1C\u897F\u6765\u6301\u7EED\u51FA\u53D1\u624D\u80FD\u4FDD\u6301\u90A3\u8FB9\u90A3\u4E2A\u7EA2\u8272\u7684\u95E8\u6301\u7EED\u6253\u5F00"

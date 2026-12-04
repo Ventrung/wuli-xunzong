@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6f95dbb7a844c14e83a1ff421cfb039, type: 3}
+  m_Name: 02_04_Shangren
+  m_EditorClassIdentifier: 
+  npcName: Shangren
+  dialogueLines:
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u6B38\uFF0C\u5C0F\u54E5"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u83AB\u8981\u5F80\u524D\u53BB\u4E86"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: -8579422209228320341, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u4E3A\u4F55\uFF1F"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u9002\u624D\u5728\u4E0B\u6B63\u662F\u60F3\u53BB\u8D27\u8231\u6700\u91CC\u9762\u53BB\u6E05\u70B9\u4E00\u4E0B\u6211\u7684\u8D27\u7269"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u8C01\u66FE\u60F3\u624D\u6CA1\u8D70\u51E0\u6B65\u5C31\u5192\u51FA\u6765\u4E00\u9762\u957F\u6EE1\u5C16\u523A\u7684\u5899"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u6211\u77A7\u7740\u5BB3\u6015\u5C31\u76F4\u63A5\u9000\u56DE\u6765\u4E86\uFF0C\u8FD9\u8BE5\u5982\u4F55\u662F\u597D\u554A"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u4E5F\u8BB8\u5F97\u53EB\u4EBA\u6765\u770B\u770B"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: -8579422209228320341, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u5F53\u771F\uFF1F\u90A3\u4F60\u5148\u522B\u6025\uFF0C\u6211\u53BB\u770B\u770B"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u90A3\u771F\u662F\u592A\u597D\u4E86\uFF0C\u4E0D\u8FC7\u4F60\u5B9A\u8981\u5C0F\u5FC3"
+  - characterName: "\u6CE2\u65AF\u5546\u4EBA"
+    characterPortrait: {fileID: 5367704358278313576, guid: ea1c1c3377d81a04da1da58c71f758a6, type: 3}
+    dialogueText: "\u613F\u4E3B\u4FDD\u4F51\u4F60\uFF0C\u5B69\u5B50"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: -8579422209228320341, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u8C22\u8C22"

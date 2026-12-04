@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6f95dbb7a844c14e83a1ff421cfb039, type: 3}
+  m_Name: Notice_05_01 1
+  m_EditorClassIdentifier: 
+  npcName: NOtice_05_01
+  dialogueLines:
+  - characterName: "\u795E\u79D8\u7559\u8A00"
+    characterPortrait: {fileID: -8845207776900307410, guid: 91154fd24c8a06c48acf941e656ac4d5, type: 3}
+    dialogueText: "\u4F60\u8981\u7684\u4E1C\u897F\u54B1\u5BB6\u62A2\u5148\u4E00\u6B65"
+  - characterName: "\u795E\u79D8\u7559\u8A00"
+    characterPortrait: {fileID: -8845207776900307410, guid: 91154fd24c8a06c48acf941e656ac4d5, type: 3}
+    dialogueText: "\u82E5\u60F3\u8981\uFF0C\u5C31\u6765\u7532\u677F\u4E0A\u627E\u6211"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: 1599094402566266504, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\uFF1F"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: 1599094402566266504, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u8FD9\u4E2A\u8BED\u8C03...\u662F\u90D1\u516C\u516C\uFF1F"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: 1599094402566266504, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u867D\u7136\u4F46\u662F\uFF0C\u4ED6\u4E3A\u4EC0\u4E48\u6BD4\u6211\u8FD8\u5FEB\uFF1F"
+  - characterName: "\u6211"
+    characterPortrait: {fileID: 1599094402566266504, guid: 7ee38b5f9eea5af41ab306cab35b6c9f, type: 3}
+    dialogueText: "\u7B97\u4E86\uFF0C\u5148\u53BB\u7532\u677F\u4E0A"
